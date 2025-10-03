@@ -1,0 +1,28 @@
+body{
+    background-color: #FFBE98
+}
+div{
+    border: 5px dashed;
+    border-style: dashed 10px;
+    border-color: #0D0D0D4;
+    padding: 40px;
+    margin-top: 50px;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    text-align:left;
+    box-sizing:content-box
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif; size: 100px; color:#0D0D0D
+}
+h1{
+    text-align: center;
+}
+label{
+    font-family: 'Courier New', Courier, monospace; size: 100px; color:#0D0D0D 
+}
+legend{
+    font-family: 'Times New Roman', Times, serif; size: 100px; color: #0D0D0D;
+}
